@@ -173,10 +173,4 @@ Se abrirá en http://localhost:8501 con métricas de latencia, tasa de error, us
 
 Más detalle sobre qué datos se registran y cómo se protegen en [`docs/seguridad_responsabilidad.md`](docs/seguridad_responsabilidad.md).
 
----
 
-## ⚠️ Notas Importantes
-
-- **No subas tu `.env`** al repositorio (está en `.gitignore`)
-- El directorio `chroma_db/` se genera automáticamente; no es necesario subirlo
-- Si actualizas `catalogo.csv`, vuelve a ejecutar `python src/3_rag_pipeline.py`
